@@ -1,14 +1,14 @@
 import { Metadata } from "next"
 
 import FeaturedProducts from "@modules/home/components/featured-products"
+import CustomSections from "@modules/home/components/custom-sections"
 import Hero from "@modules/home/components/hero"
 import { getCollectionsWithProducts } from "@lib/data/collections"
 import { getRegion } from "@lib/data/regions"
 
 export const metadata: Metadata = {
-  title: "Medusa Next.js Starter Template",
-  description:
-    "A performant frontend ecommerce starter template with Next.js 14 and Medusa.",
+  title: "True Underground Tees",
+  description: "Streetwear storefront with exclusive premium drops.",
 }
 
 export default async function Home({
@@ -27,6 +27,7 @@ export default async function Home({
   return (
     <>
       <Hero />
+      <CustomSections collections={collections} />
       <div className="py-12">
         <ul className="flex flex-col gap-x-6">
           <FeaturedProducts collections={collections} region={region} />

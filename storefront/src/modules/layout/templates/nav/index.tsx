@@ -11,8 +11,8 @@ export default async function Nav() {
 
   return (
     <div className="sticky top-0 inset-x-0 z-50 group">
-      <header className="relative h-16 mx-auto border-b duration-200 bg-white border-ui-border-base">
-        <nav className="content-container txt-xsmall-plus text-ui-fg-subtle flex items-center justify-between w-full h-full text-small-regular">
+      <header className="relative h-16 mx-auto border-b-2 border-black duration-200 bg-[#62ff9d]">
+        <nav className="content-container txt-xsmall-plus text-black flex items-center justify-between w-full h-full text-small-regular">
           <div className="flex-1 basis-0 h-full flex items-center">
             <div className="h-full">
               <SideMenu regions={regions} />
@@ -47,6 +47,9 @@ export default async function Nav() {
                 data-testid="nav-account-link"
               >
                 Account
+              </LocalizedClientLink>
+              <LocalizedClientLink className="hover:text-ui-fg-base" href="/wishlist">
+                Wishlist
               </LocalizedClientLink>
             </div>
             <Suspense
