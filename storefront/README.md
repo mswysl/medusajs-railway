@@ -81,6 +81,24 @@ cd nextjs-starter-medusa/
 mv .env.template .env.local
 ```
 
+Required for this storefront to boot:
+
+```shell
+NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY=<your-medusa-publishable-key>
+```
+
+You can create/copy a publishable key from your Medusa admin and place it in `storefront/.env.local` for local development, and in your hosting provider's environment variables for production.
+
+### Custom hero image location
+
+The homepage hero expects this file path:
+
+```text
+storefront/public/true-underground-tees-hero.jpg
+```
+
+Drop your provided image at that exact path and it will render automatically on the homepage.
+
 ### Install dependencies
 
 Use Yarn to install all dependencies.

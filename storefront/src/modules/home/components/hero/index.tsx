@@ -1,33 +1,15 @@
-import { Github } from "@medusajs/icons"
-import { Button, Heading } from "@medusajs/ui"
-
 const Hero = () => {
   return (
-    <div className="h-[75vh] w-full border-b border-ui-border-base relative bg-ui-bg-subtle">
-      <div className="absolute inset-0 z-10 flex flex-col justify-center items-center text-center small:p-32 gap-6">
-        <span>
-          <Heading
-            level="h1"
-            className="text-3xl leading-10 text-ui-fg-base font-normal"
-          >
-            Well done! You have successfully deployed your Medusa 2.0 store on Railway!
-          </Heading>
-          <Heading
-            level="h2"
-            className="text-3xl leading-10 text-ui-fg-subtle font-normal"
-          >
-            Need help customizing your store?
-          </Heading>
-        </span>
-        <a
-          href="https://funkyton.com/medusajs-2-0-is-finally-here/"
-          target="_blank"
-        >
-          <h1 style={{ textDecoration: "underline" }}>
-            Visit the tutorial
-          </h1>
-        </a>
-      </div>
+    <div className="relative min-h-[78vh] w-full border-b-2 border-black bg-black">
+      <div
+        className="h-[78vh] w-full bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/true-underground-tees-hero.jpg')" }}
+        role="img"
+        aria-label="True Underground Tees hero image"
+      />
+      <p className="absolute bottom-10 left-1/2 w-full -translate-x-1/2 px-6 text-center text-2xl font-extrabold uppercase tracking-wide text-pink-500 sm:text-4xl">
+        New shirts every three days
+      </p>
     </div>
   )
 }

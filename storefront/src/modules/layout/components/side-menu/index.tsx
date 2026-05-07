@@ -12,6 +12,7 @@ import { HttpTypes } from "@medusajs/types"
 const SideMenuItems = {
   Home: "/",
   Store: "/store",
+  Wishlist: "/wishlist",
   Search: "/search",
   Account: "/account",
   Cart: "/cart",
@@ -30,8 +31,9 @@ const SideMenu = ({ regions }: { regions: HttpTypes.StoreRegion[] | null }) => {
                 <Popover.Button
                   data-testid="nav-menu-button"
                   className="relative h-full flex items-center transition-all ease-out duration-200 focus:outline-none hover:text-ui-fg-base"
+                  aria-label="Open menu"
                 >
-                  Menu
+                  ☰
                 </Popover.Button>
               </div>
 
