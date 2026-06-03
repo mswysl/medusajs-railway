@@ -47,9 +47,16 @@ const medusaConfig = {
   },
   admin: {
     backendUrl: BACKEND_URL,
-    disable: SHOULD_DISABLE_ADMIN,
+    resolve: "@medusajs/admin-dashboard"
   },
   modules: [
+    {
+      resolve: './src/modules/kreeme-pim',
+      options: {
+        baseUrl: process.env.KREEME_PIM_URL,
+        apiKey: process.env.PIM_SYNC_API_KEY,
+      },
+    },
     {
       key: Modules.FILE,
       resolve: '@medusajs/file',
